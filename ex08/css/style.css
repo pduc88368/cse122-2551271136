@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Noto Serif", "Times New Roman", Times, serif;
+  font-size: 14px;
+  color: #222;
+  background: #fff;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Tiêu đề trang */
+.site-header {
+  padding: 16px 24px;
+  border-bottom: 2px solid #1668C1;
+}
+
+.site-header h1 {
+  font-size: 24px;
+  color: #1668C1;
+}
+
+/* Bố cục: sidebar 210px + nội dung chính, tràn toàn màn hình */
+.layout {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  min-height: calc(100vh - 62px);
+  width: 100%;
+}
+
+/* Menu dọc bên trái */
+.sidebar {
+  padding: 16px;
+  border-right: 1px solid #ddd;
+  background: #f6f8fc;
+}
+
+.sidebar h2 {
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin-bottom: 6px;
+}
+
+.sidebar a {
+  color: #1668C1;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  text-decoration: underline;
+}
+
+/* Nội dung chính */
+main {
+  padding: 16px 24px;
+}
+
+section {
+  margin-bottom: 24px;
+}
+
+.section-title {
+  background: #1668C1;
+  color: #fff;
+  font-size: 14px;
+  font-weight: normal;
+  padding: 6px 12px;
+  border-radius: 2px;
+  margin-bottom: 8px;
+}
+
+/* Bài viết: chữ bên trái, ảnh 140px bên phải */
+.post {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.post-text {
+  flex: 1;
+}
+
+.post-text h3 {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.post-text h3 a {
+  color: #1668C1;
+  text-decoration: none;
+}
+
+.post-text h3 a:hover {
+  text-decoration: underline;
+}
+
+.post-text p {
+  line-height: 1.5;
+}
+
+.post img {
+  width: 140px;
+  height: auto;
+  flex-shrink: 0;
+  display: block;
+}
+
+.empty {
+  padding: 12px 0;
+  color: #777;
+  font-style: italic;
+}
+
+/* Liên kết về đầu trang */
+.back-top {
+  display: inline-block;
+  margin-top: 8px;
+  color: #1668C1;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.back-top:hover {
+  text-decoration: underline;
+}
