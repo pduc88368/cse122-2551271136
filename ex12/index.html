@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e8">
+  <title>Lịch vạn niên</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="khung-bai">
+    <section class="to-lich" aria-label="Lịch vạn niên" aria-live="polite">
+      <output class="nam" id="nam"></output>
+      <output class="thang" id="thang"></output>
+      <output class="ngay" id="ngay"></output>
+      <output class="thu" id="thu"></output>
+    </section>
+
+    <p class="chao" id="loi-chao"></p>
+
+    <form class="form-lich" id="form-lich" aria-describedby="loi-nhap">
+      <div class="nhom-truong">
+        <label for="ngay-nhap">Ngày</label>
+        <input id="ngay-nhap" name="day" type="number" min="1" max="31" step="1" inputmode="numeric" required>
+      </div>
+      <div class="nhom-truong">
+        <label for="thang-nhap">Tháng</label>
+        <input id="thang-nhap" name="month" type="number" min="1" max="12" step="1" inputmode="numeric" required>
+      </div>
+      <div class="nhom-truong nhom-nam">
+        <label for="nam-nhap">Năm</label>
+        <input id="nam-nhap" name="year" type="number" min="1" max="9999" step="1" inputmode="numeric" required>
+      </div>
+      <button type="submit">In lịch</button>
+    </form>
+    <p class="loi-nhap" id="loi-nhap" role="alert" hidden></p>
+  </main>
+</body>
+</html>
