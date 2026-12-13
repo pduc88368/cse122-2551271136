@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChemStudio - Khám phá thế giới Hóa học</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER / NAVBAR -->
+    <header class="navbar sticky">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <a href="#home" class="logo">
+                    <i class="fas fa-atom"></i>
+                    <span>ChemStudio</span>
+                </a>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-desktop">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Trang chủ</a></li>
+                    <li><a href="#periodic" class="nav-link">Bảng tuần hoàn</a></li>
+                    <li><a href="#knowledge" class="nav-link">Kiến thức</a></li>
+                    <li><a href="#quiz" class="nav-link">Bài tập</a></li>
+                    <li><a href="#about" class="nav-link">Giới thiệu</a></li>
+                </ul>
+            </nav>
+
+            <!-- Auth Buttons -->
+            <div class="auth-buttons">
+                <button class="btn btn-login">Đăng nhập</button>
+                <button class="btn btn-signup">Đăng ký</button>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="nav-mobile" id="navMobile">
+            <ul class="nav-menu-mobile">
+                <li><a href="#home" class="nav-link-mobile">Trang chủ</a></li>
+                <li><a href="#periodic" class="nav-link-mobile">Bảng tuần hoàn</a></li>
+                <li><a href="#knowledge" class="nav-link-mobile">Kiến thức</a></li>
+                <li><a href="#quiz" class="nav-link-mobile">Bài tập</a></li>
+                <li><a href="#about" class="nav-link-mobile">Giới thiệu</a></li>
+                <li><button class="btn btn-login">Đăng nhập</button></li>
+                <li><button class="btn btn-signup">Đăng ký</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Khám phá thế giới Hóa học theo cách của bạn</h1>
+                <p class="hero-description">
+                    ChemStudio mang đến không gian học tập Hóa học trực quan, nơi bạn có thể khám phá các nguyên tố, 
+                    tiếp cận kiến thức và rèn luyện kỹ năng thông qua những bài tập tương tác.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large" id="explorePeriodicBtn">
+                        <i class="fas fa-periodic-table"></i> Khám phá bảng tuần hoàn
+                    </button>
+                    <button class="btn btn-secondary btn-large">
+                        <i class="fas fa-graduation-cap"></i> Bắt đầu học tập
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" class="molecule-animation">
+                    <!-- Atom circles -->
+                    <circle cx="200" cy="100" r="30" fill="#00D4FF" opacity="0.8" class="atom atom-1"></circle>
+                    <circle cx="100" cy="250" r="25" fill="#0066CC" opacity="0.8" class="atom atom-2"></circle>
+                    <circle cx="300" cy="250" r="25" fill="#00AA88" opacity="0.8" class="atom atom-3"></circle>
+                    
+                    <!-- Orbital lines -->
+                    <circle cx="200" cy="150" r="80" fill="none" stroke="#00D4FF" stroke-width="2" opacity="0.3" class="orbit orbit-1"></circle>
+                    <circle cx="200" cy="150" r="120" fill="none" stroke="#0066CC" stroke-width="2" opacity="0.2" class="orbit orbit-2"></circle>
+                    
+                    <!-- Electron dots -->
+                    <circle cx="260" cy="120" r="4" fill="#FFD700" class="electron electron-1"></circle>
+                    <circle cx="140" cy="110" r="4" fill="#FFD700" class="electron electron-2"></circle>
+                    <circle cx="200" cy="230" r="4" fill="#FFD700" class="electron electron-3"></circle>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- PERIODIC TABLE SECTION -->
+    <section class="periodic-section" id="periodic">
+        <div class="periodic-container">
+            <h2 class="section-title">Bảng Tuần Hoàn Các Nguyên Tố Hóa Học</h2>
+            <p class="section-subtitle">Khám phá chi tiết từng nguyên tố - Nhấn vào bất kỳ ô nào để xem thông tin</p>
+
+            <!-- Search Bar -->
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Tìm kiếm theo tên hoặc ký hiệu (vd: Oxygen, O)..." class="search-input">
+                <i class="fas fa-search search-icon"></i>
+            </div>
+
+            <!-- Legend -->
+            <div class="periodic-legend">
+                <div class="legend-item">
+                    <div class="legend-color alkali-metal"></div>
+                    <span>Kim loại kiềm</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color alkaline-earth"></div>
+                    <span>Kim loại kiềm thổ</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color transition-metal"></div>
+                    <span>Kim loại chuyển tiếp</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color lanthanide"></div>
+                    <span>Lanthanide</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color actinide"></div>
+                    <span>Actinide</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color semimetal"></div>
+                    <span>Á kim</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color nonmetal"></div>
+                    <span>Phi kim</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color halogen"></div>
+                    <span>Halogen</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color noble-gas"></div>
+                    <span>Khí hiếm</span>
+                </div>
+            </div>
+
+            <!-- Periodic Table -->
+            <div class="periodic-table-wrapper">
+                <div class="periodic-table" id="periodicTable"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features-section">
+        <div class="features-container">
+            <h2 class="section-title">Các Tính Năng Nổi Bật</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-periodic-table"></i>
+                    </div>
+                    <h3 class="feature-title">Bảng Tuần Hoàn</h3>
+                    <p class="feature-description">
+                        Tra cứu và khám phá chi tiết về 118 nguyên tố hóa học với thông tin đầy đủ, chính xác.
+                    </p>
+                    <a href="#periodic" class="feature-link">Khám phá <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3 class="feature-title">Kiến Thức Hóa Học</h3>
+                    <p class="feature-description">
+                        Tổng hợp lý thuyết, công thức và kiến thức theo từng chủ đề học tập.
+                    </p>
+                    <a href="#knowledge" class="feature-link">Học ngay <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3 class="feature-title">Bài Tập Trắc Nghiệm</h3>
+                    <p class="feature-description">
+                        Luyện tập kiến thức và kiểm tra mức độ hiểu bài qua các bài tập tương tác.
+                    </p>
+                    <a href="#quiz" class="feature-link">Làm bài <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="feature-title">Theo Dõi Tiến Độ</h3>
+                    <p class="feature-description">
+                        Theo dõi tiến độ học tập và kết quả luyện tập để cải thiện hiệu suất.
+                    </p>
+                    <a href="#" class="feature-link">Xem chi tiết <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEARNING SECTION -->
+    <section class="learning-section" id="knowledge">
+        <div class="learning-container">
+            <h2 class="section-title">Các Chủ Đề Nổi Bật</h2>
+            <div class="learning-grid">
+                <div class="learning-card">
+                    <div class="learning-image learning-image-1"></div>
+                    <div class="learning-content">
+                        <h3>Cấu Tạo Nguyên Tử</h3>
+                        <p>Tìm hiểu về cấu trúc của nguyên tử, electron, proton và neutron.</p>
+                    </div>
+                </div>
+
+                <div class="learning-card">
+                    <div class="learning-image learning-image-2"></div>
+                    <div class="learning-content">
+                        <h3>Bảng Tuần Hoàn Các Nguyên Tố</h3>
+                        <p>Khám phá sự sắp xếp và tính chất của các nguyên tố trong bảng tuần hoàn.</p>
+                    </div>
+                </div>
+
+                <div class="learning-card">
+                    <div class="learning-image learning-image-3"></div>
+                    <div class="learning-content">
+                        <h3>Liên Kết Hóa Học</h3>
+                        <p>Hiểu rõ các loại liên kết hóa học và cách các nguyên tử kết hợp với nhau.</p>
+                    </div>
+                </div>
+
+                <div class="learning-card">
+                    <div class="learning-image learning-image-4"></div>
+                    <div class="learning-content">
+                        <h3>Phản Ứng Hóa Học</h3>
+                        <p>Tìm hiểu về các loại phản ứng hóa học và cách cân bằng phương trình hóa học.</p>
+                    </div>
+                </div>
+
+                <div class="learning-card">
+                    <div class="learning-image learning-image-5"></div>
+                    <div class="learning-content">
+                        <h3>Axit, Bazơ và Muối</h3>
+                        <p>Nắm vững các khái niệm về axit, bazơ, muối và cách xác định pH.</p>
+                    </div>
+                </div>
+
+                <div class="learning-card">
+                    <div class="learning-image learning-image-6"></div>
+                    <div class="learning-content">
+                        <h3>Hóa Học Vô Cơ & Hữu Cơ</h3>
+                        <p>Phân biệt các đặc điểm của hóa học vô cơ và hữu cơ.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUIZ SECTION -->
+    <section class="quiz-section" id="quiz">
+        <div class="quiz-container">
+            <h2 class="section-title">Bài Kiểm Tra & Luyện Tập</h2>
+            <div class="quiz-grid">
+                <div class="quiz-card">
+                    <div class="quiz-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Kiến Thức Hóa Học Cơ Bản</h3>
+                    <p>Kiểm tra kiến thức cơ bản về hóa học</p>
+                    <div class="quiz-meta">
+                        <span class="quiz-difficulty">Dễ</span>
+                        <span class="quiz-questions">10 câu</span>
+                    </div>
+                    <button class="btn btn-secondary btn-block">Làm bài ngay</button>
+                </div>
+
+                <div class="quiz-card">
+                    <div class="quiz-icon">
+                        <i class="fas fa-periodic-table"></i>
+                    </div>
+                    <h3>Nhận Biết Nguyên Tố</h3>
+                    <p>Luyện khả năng nhận biết các nguyên tố</p>
+                    <div class="quiz-meta">
+                        <span class="quiz-difficulty">Trung bình</span>
+                        <span class="quiz-questions">15 câu</span>
+                    </div>
+                    <button class="btn btn-secondary btn-block">Làm bài ngay</button>
+                </div>
+
+                <div class="quiz-card">
+                    <div class="quiz-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Phản Ứng Hóa Học</h3>
+                    <p>Luyện tập cân bằng và phân tích phản ứng hóa học</p>
+                    <div class="quiz-meta">
+                        <span class="quiz-difficulty">Khó</span>
+                        <span class="quiz-questions">20 câu</span>
+                    </div>
+                    <button class="btn btn-secondary btn-block">Làm bài ngay</button>
+                </div>
+
+                <div class="quiz-card">
+                    <div class="quiz-icon">
+                        <i class="fas fa-beaker"></i>
+                    </div>
+                    <h3>Hóa Học Vô Cơ</h3>
+                    <p>Kiểm tra kiến thức về hóa học vô cơ</p>
+                    <div class="quiz-meta">
+                        <span class="quiz-difficulty">Khó</span>
+                        <span class="quiz-questions">25 câu</span>
+                    </div>
+                    <button class="btn btn-secondary btn-block">Làm bài ngay</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+        <div class="about-container">
+            <h2 class="section-title">Về ChemStudio</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Hệ Thống Hỗ Trợ Giảng Dạy và Học Tập Môn Hóa Học</h3>
+                    <p>
+                        ChemStudio là một nền tảng giáo dục trực tuyến được thiết kế để hỗ trợ học sinh và giáo viên 
+                        trong quá trình học tập và giảng dạy môn Hóa học. Với giao diện thân thiện, trực quan và dễ sử dụng, 
+                        ChemStudio cung cấp:
+                    </p>
+                    <ul class="about-list">
+                        <li><i class="fas fa-check-circle"></i> Bảng tuần hoàn tương tác với 118 nguyên tố</li>
+                        <li><i class="fas fa-check-circle"></i> Thư viện kiến thức hóa học phong phú</li>
+                        <li><i class="fas fa-check-circle"></i> Bài tập trắc nghiệm và luyện tập tương tác</li>
+                        <li><i class="fas fa-check-circle"></i> Theo dõi tiến độ học tập chi tiết</li>
+                        <li><i class="fas fa-check-circle"></i> Giao diện responsive cho mọi thiết bị</li>
+                    </ul>
+                </div>
+                <div class="about-team">
+                    <h3>Nhóm Thực Hiện</h3>
+                    <p>ChemStudio là sản phẩm của một nhóm học sinh / sinh viên yêu thích hóa học và công nghệ.</p>
+                    <p class="about-contact"><strong>Liên hệ:</strong> info@chemstudio.edu.vn</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>ChemStudio</h4>
+                <p>Hệ thống hỗ trợ giảng dạy và học tập môn Hóa học.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Điều Hướng</h4>
+                <ul>
+                    <li><a href="#home">Trang chủ</a></li>
+                    <li><a href="#periodic">Bảng tuần hoàn</a></li>
+                    <li><a href="#knowledge">Kiến thức</a></li>
+                    <li><a href="#quiz">Bài tập</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Chủ Đề Học Tập</h4>
+                <ul>
+                    <li><a href="#">Cấu tạo nguyên tử</a></li>
+                    <li><a href="#">Liên kết hóa học</a></li>
+                    <li><a href="#">Phản ứng hóa học</a></li>
+                    <li><a href="#">Hóa học vô cơ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Thông Tin</h4>
+                <ul>
+                    <li><a href="#">Giới thiệu</a></li>
+                    <li><a href="#">Liên hệ</a></li>
+                    <li><a href="#">Chính sách bảo mật</a></li>
+                    <li><a href="#">Điều khoản sử dụng</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 ChemStudio. Bản quyền thuộc về Nhóm thực hiện. Tất cả các quyền được bảo lưu.</p>
+        </div>
+    </footer>
+
+    <!-- ELEMENT DETAIL MODAL -->
+    <div class="modal" id="elementModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <div class="modal-body">
+                <div class="element-card-detailed">
+                    <div class="element-header" id="elementHeader"></div>
+                    <div class="element-info" id="elementInfo"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="JS/main.js"></script>
+    <script src="JS/periodic-table.js"></script>
+</body>
+</html>

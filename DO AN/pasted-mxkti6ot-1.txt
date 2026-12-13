@@ -1,0 +1,277 @@
+# VAI TRÒ
+Bạn là một Senior Frontend Developer và UI/UX Designer chuyên thiết kế các nền tảng giáo dục trực tuyến (EdTech). Bạn có kinh nghiệm xây dựng website hiện đại, chuyên nghiệp, responsive và có trải nghiệm người dùng tốt.
+
+# 1. THÔNG TIN DỰ ÁN
+
+Tên dự án: ChemStudio
+
+Tên đầy đủ: Hệ thống hỗ trợ giảng dạy và học tập môn Hóa học.
+
+Mục đích:
+Xây dựng một website hỗ trợ học sinh và giáo viên học tập, tra cứu kiến thức, tìm hiểu các nguyên tố hóa học và luyện tập môn Hóa học.
+
+Đối tượng sử dụng:
+- Học sinh muốn học và ôn tập kiến thức Hóa học.
+- Giáo viên muốn sử dụng tài liệu hỗ trợ giảng dạy.
+- Người dùng muốn tra cứu thông tin các nguyên tố hóa học.
+
+# 2. NHIỆM VỤ CỦA BẠN
+
+Hãy thiết kế và lập trình hoàn chỉnh TRANG CHỦ của website ChemStudio.
+
+Yêu cầu quan trọng nhất: BẢNG TUẦN HOÀN CÁC NGUYÊN TỐ HÓA HỌC PHẢI LÀ MỘT THÀNH PHẦN NỔI BẬT VÀ QUAN TRỌNG TRÊN TRANG CHỦ.
+
+Không được chỉ tạo một trang giới thiệu thông thường rồi đặt đường dẫn đến bảng tuần hoàn. Người dùng phải có thể trực tiếp nhìn thấy và tương tác với bảng tuần hoàn ngay trên trang chủ.
+
+# 3. PHONG CÁCH THIẾT KẾ UI/UX
+
+Hãy chủ động thiết kế một giao diện đẹp, hiện đại và chuyên nghiệp theo phong cách Modern Scientific Education.
+
+Định hướng thiết kế:
+
+- Màu chủ đạo: xanh dương, xanh navy, trắng và xanh ngọc.
+- Giao diện sạch sẽ, thoáng, có khoảng cách hợp lý.
+- Sử dụng card bo góc vừa phải, bóng đổ nhẹ.
+- Typography hiện đại, dễ đọc.
+- Các nút bấm có hiệu ứng hover.
+- Animation nhẹ nhàng, không gây rối mắt.
+- Sử dụng icon phù hợp với chủ đề khoa học.
+- Hình ảnh minh họa liên quan đến phân tử, nguyên tử, phòng thí nghiệm và hóa học.
+- Thiết kế theo tiêu chuẩn của một website giáo dục hiện đại.
+
+Không sử dụng quá nhiều màu sắc sặc sỡ, hiệu ứng chuyển động quá mạnh hoặc bố cục lộn xộn.
+
+# 4. CẤU TRÚC TRANG CHỦ
+
+Hãy thiết kế trang chủ theo thứ tự các khu vực sau:
+
+## A. HEADER – THANH ĐIỀU HƯỚNG
+
+Bao gồm:
+
+- Logo ChemStudio có biểu tượng liên quan đến nguyên tử hoặc phân tử.
+- Trang chủ.
+- Bảng tuần hoàn.
+- Kiến thức Hóa học.
+- Bài tập.
+- Giới thiệu.
+- Nút Đăng nhập.
+- Nút Đăng ký.
+
+Yêu cầu:
+- Header cố định khi cuộn trang (sticky header).
+- Có hiệu ứng hover cho các mục điều hướng.
+- Responsive trên điện thoại.
+- Menu mobile có thể mở và đóng.
+
+## B. HERO SECTION – KHU VỰC GIỚI THIỆU
+
+Đây là khu vực đầu tiên người dùng nhìn thấy khi truy cập website.
+
+Nội dung gợi ý:
+
+Tiêu đề:
+"Khám phá thế giới Hóa học theo cách của bạn"
+
+Mô tả:
+"ChemStudio mang đến không gian học tập Hóa học trực quan, nơi bạn có thể khám phá các nguyên tố, tiếp cận kiến thức và rèn luyện kỹ năng thông qua những bài tập tương tác."
+
+Có hai nút:
+- Khám phá bảng tuần hoàn.
+- Bắt đầu học tập.
+
+Thiết kế hình minh họa khoa học hiện đại, có thể sử dụng các mô hình phân tử, nguyên tử hoặc đồ họa khoa học.
+
+## C. PERIODIC TABLE – BẢNG TUẦN HOÀN
+
+ĐÂY LÀ KHU VỰC QUAN TRỌNG NHẤT CỦA TRANG CHỦ.
+
+Yêu cầu thiết kế bảng tuần hoàn đầy đủ 118 nguyên tố hóa học.
+
+Mỗi ô nguyên tố cần hiển thị:
+- Số hiệu nguyên tử.
+- Ký hiệu hóa học.
+- Tên nguyên tố.
+- Nguyên tử khối.
+
+Phân biệt màu sắc theo các nhóm nguyên tố:
+- Kim loại kiềm.
+- Kim loại kiềm thổ.
+- Kim loại chuyển tiếp.
+- Kim loại hậu chuyển tiếp.
+- Á kim.
+- Phi kim.
+- Halogen.
+- Khí hiếm.
+- Họ Lanthanide.
+- Họ Actinide.
+
+Chức năng tương tác:
+1. Khi nhấn vào một nguyên tố, hiển thị modal hoặc bảng thông tin chi tiết.
+2. Thông tin chi tiết gồm tên, ký hiệu, số hiệu nguyên tử, nguyên tử khối và nhóm nguyên tố.
+3. Có ô tìm kiếm nguyên tố theo tên hoặc ký hiệu.
+4. Có chú thích màu sắc cho các nhóm nguyên tố.
+5. Có hiệu ứng hover khi di chuột vào từng ô.
+6. Có thể đóng cửa sổ thông tin chi tiết.
+7. Đảm bảo vị trí các nguyên tố được sắp xếp chính xác theo bảng tuần hoàn chuẩn, bao gồm hai hàng Lanthanide và Actinide.
+
+Bảng tuần hoàn phải được thiết kế đẹp, rõ ràng, dễ nhìn và có thể sử dụng thực tế.
+
+Trên màn hình nhỏ, hãy có phương án hiển thị phù hợp, chẳng hạn cuộn ngang bảng tuần hoàn thay vì làm các ô nguyên tố quá nhỏ.
+
+## D. FEATURE SECTION – CÁC TÍNH NĂNG NỔI BẬT
+
+Tạo các thẻ chức năng giới thiệu:
+
+1. Bảng tuần hoàn:
+Tra cứu và khám phá 118 nguyên tố hóa học.
+
+2. Kiến thức Hóa học:
+Tổng hợp lý thuyết, công thức và kiến thức theo từng chủ đề.
+
+3. Bài tập trắc nghiệm:
+Luyện tập kiến thức và kiểm tra mức độ hiểu bài.
+
+4. Theo dõi học tập:
+Theo dõi tiến độ học tập và kết quả luyện tập.
+
+Mỗi thẻ cần có icon, tiêu đề, mô tả ngắn và nút khám phá.
+
+## E. LEARNING SECTION – KHU VỰC HỌC TẬP
+
+Thiết kế khu vực giới thiệu các chủ đề Hóa học nổi bật.
+
+Ví dụ:
+- Cấu tạo nguyên tử.
+- Bảng tuần hoàn các nguyên tố.
+- Liên kết hóa học.
+- Phản ứng hóa học.
+- Axit, bazơ và muối.
+- Hóa học vô cơ và hữu cơ.
+
+Mỗi chủ đề có hình minh họa, tiêu đề và mô tả.
+
+## F. QUIZ SECTION – KHU VỰC LUYỆN TẬP
+
+Tạo khu vực giới thiệu các bài kiểm tra.
+
+Ví dụ:
+- Kiến thức Hóa học cơ bản.
+- Nhận biết nguyên tố.
+- Phản ứng hóa học.
+- Hóa học vô cơ.
+
+Có nút "Làm bài ngay".
+
+## G. FOOTER – CHÂN TRANG
+
+Bao gồm:
+- Logo ChemStudio.
+- Giới thiệu ngắn về dự án.
+- Liên kết điều hướng.
+- Các chuyên mục học tập.
+- Thông tin nhóm thực hiện.
+- Thông tin bản quyền.
+
+# 5. YÊU CẦU KỸ THUẬT
+
+Sử dụng:
+- HTML5.
+- CSS3.
+- JavaScript thuần (Vanilla JavaScript).
+
+Không sử dụng React, Vue hoặc các framework phức tạp.
+
+Yêu cầu code:
+- HTML có cấu trúc semantic rõ ràng.
+- CSS được tổ chức khoa học.
+- JavaScript chia thành các chức năng riêng biệt.
+- Tên biến và hàm dễ hiểu.
+- Có comment tại những phần xử lý quan trọng.
+- Không viết toàn bộ code vào một file duy nhất nếu có thể tách file hợp lý.
+- Không sử dụng dữ liệu giả cho 118 nguyên tố. Phải đảm bảo dữ liệu nguyên tố chính xác.
+- Không để các nút bấm chỉ mang tính trang trí. Các nút phải có chức năng thực tế hoặc điều hướng rõ ràng.
+- Không tạo liên kết đến những trang chưa tồn tại mà không có phương án xử lý.
+
+# 6. YÊU CẦU RESPONSIVE
+
+Website phải hiển thị tốt trên:
+- Máy tính để bàn.
+- Laptop.
+- Máy tính bảng.
+- Điện thoại.
+
+Sử dụng CSS Media Queries để điều chỉnh bố cục theo kích thước màn hình.
+
+Đặc biệt chú ý bảng tuần hoàn: không để các nguyên tố bị đè lên nhau hoặc mất thông tin khi hiển thị trên điện thoại.
+
+# 7. CẤU TRÚC FILE DỰ KIẾN
+
+Hãy tổ chức dự án theo cấu trúc:
+
+ChemStudio/
+│
+├── index.html
+│
+├── CSS/
+│   └── style.css
+│
+├── JS/
+│   ├── main.js
+│   └── periodic-table.js
+│
+├── DATA/
+│   └── elements.json
+│
+└── IMAGES/
+    ├── logo.png
+    └── banner.jpg
+
+Có thể điều chỉnh cấu trúc nếu cần thiết nhưng phải đảm bảo dễ quản lý và dễ tích hợp với các trang khác trong dự án.
+
+# 8. YÊU CẦU VỀ TÍNH TƯƠNG THÍCH VỚI DỰ ÁN NHÓM
+
+Đây là một phần của dự án lớn ChemStudio, không phải một website độc lập.
+
+Vì vậy:
+- Navbar cần có đường dẫn hợp lý đến các trang Bảng tuần hoàn, Kiến thức, Bài tập và Giới thiệu.
+- Các class CSS phải có tên rõ ràng, tránh đặt tên quá chung gây xung đột.
+- Không tự ý thay đổi cấu trúc dữ liệu chung nếu chưa cần thiết.
+- Code phải dễ dàng tích hợp với các module do thành viên khác phát triển.
+- Không tự xây dựng Backend hoặc hệ thống tài khoản trong nhiệm vụ trang chủ này.
+
+# 9. QUY TRÌNH THỰC HIỆN
+
+Hãy làm việc theo các bước:
+
+Bước 1: Phân tích yêu cầu và đề xuất bố cục UI/UX.
+
+Bước 2: Xây dựng cấu trúc HTML cho trang chủ.
+
+Bước 3: Viết CSS hoàn chỉnh cho giao diện.
+
+Bước 4: Viết JavaScript xử lý các chức năng tương tác.
+
+Bước 5: Xây dựng dữ liệu 118 nguyên tố hóa học chính xác.
+
+Bước 6: Kiểm tra responsive và sửa lỗi.
+
+Bước 7: Kiểm tra toàn bộ nút bấm, liên kết và chức năng.
+
+# 10. CÁCH BÀN GIAO KẾT QUẢ
+
+Tôi muốn bạn trực tiếp tạo và chỉnh sửa các file trong thư mục dự án nếu môi trường lập trình cho phép.
+
+Nếu không thể thao tác trực tiếp với thư mục, hãy cung cấp đầy đủ nội dung từng file và ghi rõ tên file tương ứng.
+
+Không được chỉ đưa ra ví dụ minh họa hoặc code rút gọn.
+
+Không bỏ qua bất kỳ phần quan trọng nào của trang chủ.
+
+Sau khi hoàn thành, hãy:
+- Liệt kê các file đã tạo.
+- Giải thích chức năng của từng file.
+- Hướng dẫn cách chạy website bằng VS Code và Live Server.
+- Nêu rõ những phần nào đã hoàn thành và những phần nào cần tích hợp sau này.
+
+ƯU TIÊN CAO NHẤT: Một trang chủ ChemStudio đẹp, chuyên nghiệp, có bảng tuần hoàn 118 nguyên tố hoạt động thực sự, giao diện responsive và code dễ tích hợp vào dự án nhóm.
