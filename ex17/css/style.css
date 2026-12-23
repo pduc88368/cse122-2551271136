@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font:
+    16px/1.55 system-ui,
+    sans-serif;
+  color: #182333;
+  background: #f3f6fa;
+}
+button,
+input {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+main {
+  width: min(94%, 1050px);
+  margin: 5vh auto;
+}
+body {
+  background: #fff7ed;
+}
+.the-dk {
+  margin: auto;
+  max-width: 560px;
+  background: white;
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  padding: 28px;
+}
+h1 {
+  color: #c2410c;
+  text-align: center;
+  font-size: 26px;
+}
+input,
+button {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+}
+label {
+  display: block;
+  margin: 10px 0 4px;
+  font-weight: 600;
+}
+input.loi {
+  border-color: #dc2626;
+  background: #fef2f2;
+}
+input.ok {
+  border-color: #16a34a;
+  background: white;
+}
+.tb {
+  min-height: 22px;
+  font-size: 14px;
+}
+.tb.loi {
+  color: #dc2626;
+}
+.tb.ok,
+output {
+  color: #16a34a;
+}
+button {
+  background: #c2410c;
+  color: white;
+  border: none;
+  margin: 10px 0;
+}
