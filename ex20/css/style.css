@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font:
+    16px/1.55 system-ui,
+    sans-serif;
+  color: #182333;
+  background: #f3f6fa;
+}
+button,
+input {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+main {
+  width: min(94%, 1050px);
+  margin: 5vh auto;
+}
+main {
+  text-align: center;
+}
+.khung-anh {
+  background: #1c2226;
+  border-radius: 12px;
+  padding: 28px;
+  max-width: 440px;
+  margin: auto;
+}
+img {
+  height: 320px;
+  object-fit: contain;
+  margin: auto;
+  transition:
+    filter 0.35s,
+    transform 0.35s;
+}
+h1 {
+  font: italic bold 42px Georgia;
+  margin-top: 18px;
+  background: linear-gradient(#ab7100, #fff4ad, #db9112);
+  background-clip: text;
+  color: transparent;
+}
+.thanh-nut {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 24px auto;
+}
+button {
+  border: 1px solid #ced6df;
+  border-radius: 6px;
+  background: white;
+  padding: 7px 12px;
+}
+.active {
+  background: #0d6efd;
+  color: white;
+}
+.fx0 {
+  filter: grayscale(1);
+}
+.fx1 {
+  filter: grayscale(1) invert(1) contrast(1.6);
+}
+.fx2 {
+  filter: invert(1);
+}
+.fx3 {
+  transform: scaleX(-1);
+}
+.fx4 {
+  transform: scaleY(-1);
+}
+.fx5 {
+  filter: drop-shadow(0 0 14px gold);
+}
+.fx6 {
+  filter: drop-shadow(5px 5px 5px #000);
+}
+.fx7 {
+  filter: drop-shadow(9px 9px 0 #933);
+}
+.fx8 {
+  filter: drop-shadow(12px 16px 8px #999);
+}
+.fx9 {
+  filter: blur(4px);
+}
+.fx10 {
+  filter: url(#song);
+}
+.fx11 {
+  mask-image: radial-gradient(ellipse, black 30%, transparent 70%);
+}
+.fx12 {
+  filter: opacity(0.45);
+}

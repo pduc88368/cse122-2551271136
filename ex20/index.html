@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hiệu ứng ảnh</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page">
+    <main>
+      <svg width="0" height="0" aria-hidden="true">
+        <filter id="song">
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency=".01 .06"
+            numOctaves="2"
+            result="noise"
+          />
+          <feDisplacementMap
+            in="SourceGraphic"
+            in2="noise"
+            scale="24"
+            xChannelSelector="R"
+            yChannelSelector="G"
+          />
+        </filter>
+      </svg>
+      <div class="khung-anh">
+        <img class="fx0" src="images/hoahong.gif" alt="Hoa hồng đỏ" />
+        <h1>Special For You</h1>
+      </div>
+      <div class="thanh-nut">
+        <button>Gray</button><button>Xray</button><button>Invert</button
+        ><button>Flip H</button><button>FlipV</button><button>Glow</button
+        ><button>Shadow</button><button>Bold Shadow</button
+        ><button>DropShadow</button><button>Blur</button><button>Wave</button
+        ><button>Mask</button><button>Alpha</button>
+      </div>
+      <small
+        >Ảnh chuyển sang GIF từ
+        <a
+          href="https://commons.wikimedia.org/wiki/File:Red_rose_against_a_black_background.jpg"
+          >Amardipghosh</a
+        >
+        ·
+        <a href="https://creativecommons.org/licenses/by-sa/3.0/"
+          >CC BY-SA 3.0</a
+        ></small
+      >
+    </main>
+    <script src="js/script.js"></script>
+  </body>
+</html>

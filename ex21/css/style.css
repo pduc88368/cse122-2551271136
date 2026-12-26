@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font:
+    16px/1.55 system-ui,
+    sans-serif;
+  color: #182333;
+  background: #f3f6fa;
+}
+button,
+input {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+main {
+  width: min(94%, 1050px);
+  margin: 5vh auto;
+}
+body {
+  display: grid;
+  grid-template-areas: "banner banner banner" "menu main qc";
+  grid-template-columns: 200px 1fr 190px;
+  grid-template-rows: auto 1fr;
+  min-height: 100vh;
+}
+header {
+  grid-area: banner;
+  background: #c62828 url(../images/nen-banner.jpg) center/cover;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+header img {
+  width: 80px;
+}
+nav {
+  grid-area: menu;
+  background: linear-gradient(#c62828, #8e0000);
+}
+a {
+  display: block;
+  padding: 15px;
+  color: white;
+  text-decoration: none;
+  border-bottom: 1px solid #ffffff55;
+}
+a:hover {
+  background: #780000;
+}
+main {
+  grid-area: main;
+  margin: 0;
+  width: 100%;
+  padding: 24px;
+  background: white;
+}
+h2,
+h3 {
+  color: #b71c1c;
+}
+section {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+section:target {
+  background: #fff4dd;
+}
+aside {
+  grid-area: qc;
+  padding: 12px;
+}
+aside img {
+  margin-bottom: 12px;
+}
+@media (max-width: 768px) {
+  body {
+    grid-template-areas: "banner" "menu" "main" "qc";
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+  h1 {
+    font-size: 21px;
+  }
+  aside {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  aside img {
+    width: 145px;
+  }
+}
