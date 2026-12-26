@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font:
+    16px/1.55 system-ui,
+    sans-serif;
+  color: #182333;
+  background: #f3f6fa;
+}
+button,
+input {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+main {
+  width: min(94%, 1050px);
+  margin: 5vh auto;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 45px;
+}
+.plans {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.plan {
+  background: white;
+  padding: 26px;
+  border-radius: 16px;
+  border: 1px solid #dee3ed;
+  display: flex;
+  flex-direction: column;
+}
+.plan.hot {
+  border: 2px solid #4f46e5;
+  transform: translateY(-10px);
+  box-shadow: 0 14px 30px rgba(79, 70, 229, 0.22);
+  padding-bottom: 16px;
+  padding-top: 36px;
+}
+strong {
+  color: #4f46e5;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+h2 {
+  margin-top: 12px;
+}
+p {
+  font-size: 34px;
+  font-weight: bold;
+}
+small {
+  font-size: 14px;
+  color: #657187;
+}
+ul {
+  flex: 1;
+  list-style: none;
+  padding: 0;
+  line-height: 2;
+}
+li:before {
+  content: "✓ ";
+  color: #16a34a;
+}
+button {
+  border: 1px solid #4f46e5;
+  color: #4f46e5;
+  background: white;
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: bold;
+}
+.hot button,
+button:hover {
+  background: #4f46e5;
+  color: white;
+}
+@media (max-width: 768px) {
+  .plans {
+    grid-template-columns: 1fr;
+  }
+  .plan.hot {
+    transform: none;
+    padding: 26px;
+  }
+}
