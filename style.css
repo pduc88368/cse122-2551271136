@@ -1,2 +1,1 @@
-.container { max-width: 900px; }
-.carousel-item img { height: 360px; object-fit: cover; }
+.card-img-top { height: 180px; object-fit: cover; }
