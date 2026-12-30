@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSE122 · Thực hành lập trình Web</title>
+<link rel="stylesheet" href="portal.css">
+<link rel="stylesheet" href="account.css">
+<header><nav class="wrap"><a class="brand" href="#"><b>&lt;/&gt;</b> CSE122</a><a href="#bai-tap">Bài tập</a><a href="#chemstudio">Đồ án</a><a class="git" href="https://github.com/pduc88368/cse122-2551271136" target="_blank" rel="noopener">GitHub ↗</a>
+<div id="account" hidden>
+  <button id="login">Đăng nhập bằng Google</button>
+  <details id="profile" hidden>
+    <summary><img id="avatar" alt="" referrerpolicy="no-referrer" hidden><span id="displayName"></span> ▾</summary>
+    <div><p id="email"></p><button id="logout">Đăng xuất</button></div>
+  </details>
+</div>
+</nav><p class="wrap" role="status" id="authMessage" hidden></p></header>
+<main class="wrap">
+<section class="hero">
+<svg viewBox="0 0 440 300" aria-hidden="true">
+<defs>
+<radialGradient id="core" cx=".32" cy=".24" r=".78"><stop stop-color="#fff"/><stop offset=".32" stop-color="#86fff1"/><stop offset=".8" stop-color="#00a69a"/><stop offset="1" stop-color="#036275"/></radialGradient>
+<radialGradient id="pink" cx=".3" cy=".26" r=".75"><stop stop-color="#fff"/><stop offset=".35" stop-color="#dfc0ff"/><stop offset="1" stop-color="#8656e8"/></radialGradient>
+<ellipse id="orbit" cx="222" cy="150" rx="175" ry="58" fill="none" stroke="#a2faf1" stroke-width="1.6"/>
+</defs>
+<g opacity=".7"><use href="#orbit" transform="rotate(-12 222 150)"/><use href="#orbit" transform="rotate(48 222 150)"/><use href="#orbit" transform="rotate(108 222 150)"/></g>
+<circle cx="222" cy="150" r="54" fill="url(#core)"/><circle cx="82" cy="144" r="17" fill="url(#pink)"/><circle cx="344" cy="238" r="23" fill="url(#pink)"/><circle cx="307" cy="40" r="14" fill="url(#core)"/>
+<path stroke="#acfff5" stroke-width="2" d="M58 57h16m-8 -8v16M380 175h22m-11 -11v22M99 237h12m-6 -6v12"/>
+</svg>
+<small>ĐỒ ÁN MÔN HỌC</small>
+<h1>ChemStudio</h1>
+<p>Khám phá hóa học qua bảng tuần hoàn tương tác.</p>
+<a href="#chemstudio">Mở đồ án　↗</a>
+</section>
+<section id="bai-tap">
+<div class="row"><h2>Bài tập thực hành</h2><input id="search" type="search" aria-label="Tìm bài tập" placeholder="Tìm theo tên hoặc số bài…"></div>
+<div class="row"><div id="filters"></div><output id="count"></output></div>
+<div id="grid"></div>
+<p id="empty" hidden>Không tìm thấy bài phù hợp. <button id="reset">Xem tất cả</button></p>
+</section>
+<footer>CSE122　 /　 Lập trình Web　 ·　 2551271136 <a href="#">Lên đầu trang ↑</a></footer>
+</main>
+<section id="viewer" hidden><div class="bar"><a id="back" href="#bai-tap">← Danh sách</a><strong id="caption"></strong><a id="prev" aria-label="Bài trước">←</a><a id="next" aria-label="Bài sau">→</a><a id="open" target="_blank" rel="noopener" aria-label="Mở tab mới">↗</a></div><iframe title="Nội dung bài học"></iframe></section>
+<script src="portal.js"></script>
+<script src="firebase-config.js"></script>
+<script src="account.js"></script>
+</html>

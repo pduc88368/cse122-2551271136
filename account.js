@@ -1,11 +1,15 @@
 ;(async function () {
   const config = window.cseFirebase
-  if (!config?.apiKey || !config.authDomain || !config.projectId) return
   const el = id => document.getElementById(id)
   const login = el('login'), logout = el('logout'), profile = el('profile')
   function message(text) {
     el('authMessage').textContent = text
     el('authMessage').hidden = !text
+  }
+  if (!config?.apiKey || !config.authDomain || !config.projectId) {
+    el('account').hidden = false
+    login.onclick = () => message('Đăng nhập Google chưa được kích hoạt. Bạn vẫn có thể xem trang với tư cách khách.')
+    return
   }
   if (location.protocol === 'file:') {
     el('account').hidden = false

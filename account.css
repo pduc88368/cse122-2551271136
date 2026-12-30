@@ -1,4 +1,10 @@
 #account{position:relative}
+.navbar #account{margin-inline-start:12px}
+.navbar #account button{border-radius:24px;cursor:pointer;font:500 14px Arial,sans-serif}
+.navbar #logout{background:#154bad;color:white;border:0;padding:10px 16px}
+.navbar #profile div{color:#162033;z-index:1050}
+.navbar #profile summary{color:white}
+@media(max-width:991px){.navbar #account{width:100%;text-align:right;margin:8px 0 0}.navbar #profile summary{justify-content:flex-end}}
 #login{background:#fff;color:#202124;border:1px solid #747775;padding:11px 16px}
 #login:hover{background:#f1f6ff}
 #account button:disabled{cursor:wait;opacity:.65}
