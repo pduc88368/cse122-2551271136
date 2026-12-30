@@ -4,7 +4,16 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CSE122 · Thực hành lập trình Web</title>
 <link rel="stylesheet" href="portal.css">
-<header><nav class="wrap"><a class="brand" href="#"><b>&lt;/&gt;</b> CSE122</a><a href="#bai-tap">Bài tập</a><a href="#chemstudio">Đồ án</a><a class="git" href="https://github.com/pduc88368/cse122-2551271136" target="_blank" rel="noopener">GitHub ↗</a></nav></header>
+<link rel="stylesheet" href="account.css">
+<header><nav class="wrap"><a class="brand" href="#"><b>&lt;/&gt;</b> CSE122</a><a href="#bai-tap">Bài tập</a><a href="#chemstudio">Đồ án</a><a class="git" href="https://github.com/pduc88368/cse122-2551271136" target="_blank" rel="noopener">GitHub ↗</a>
+<div id="account" hidden>
+  <button id="login">Đăng nhập bằng Google</button>
+  <details id="profile" hidden>
+    <summary><img id="avatar" alt="" referrerpolicy="no-referrer" hidden><span id="displayName"></span> ▾</summary>
+    <div><p id="email"></p><button id="logout">Đăng xuất</button></div>
+  </details>
+</div>
+</nav><p class="wrap" role="status" id="authMessage" hidden></p></header>
 <main class="wrap">
 <section class="hero">
 <svg viewBox="0 0 440 300" aria-hidden="true">
@@ -32,4 +41,6 @@
 </main>
 <section id="viewer" hidden><div class="bar"><a id="back" href="#bai-tap">← Danh sách</a><strong id="caption"></strong><a id="prev" aria-label="Bài trước">←</a><a id="next" aria-label="Bài sau">→</a><a id="open" target="_blank" rel="noopener" aria-label="Mở tab mới">↗</a></div><iframe title="Nội dung bài học"></iframe></section>
 <script src="portal.js"></script>
+<script src="firebase-config.js"></script>
+<script src="account.js"></script>
 </html>

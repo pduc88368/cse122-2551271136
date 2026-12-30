@@ -1,0 +1,12 @@
+#account{position:relative}
+#login{background:#fff;color:#202124;border:1px solid #747775;padding:11px 16px}
+#login:hover{background:#f1f6ff}
+#account button:disabled{cursor:wait;opacity:.65}
+#profile summary{display:flex;align-items:center;gap:8px;cursor:pointer}
+#displayName{max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#avatar{width:34px;height:34px;border-radius:50%}
+#profile div{position:absolute;right:0;top:calc(100% + 10px);background:white;padding:18px;border:1px solid #dae1eb;border-radius:14px;box-shadow:0 6px 20px #10244321;z-index:2;width:min(290px,88vw);overflow-wrap:anywhere}
+#email{margin-bottom:12px;font-weight:400}
+#authMessage{padding:8px 0 14px;color:#983817;font-size:14px}
+@media(max-width:940px){nav.wrap{flex-wrap:wrap;height:auto;padding:14px 0;gap:14px}#account{margin-left:auto}}
+@media(max-width:680px){nav.wrap>a:not(.brand){order:3}nav.wrap .git{margin-left:auto}#account{max-width:62%}#login{font-size:13px;padding:9px}#displayName{max-width:25vw}nav.wrap:has(#account:not([hidden])):before{content:'';order:2;width:100%;height:0;margin:-5px 0}}
